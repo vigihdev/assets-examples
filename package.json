@@ -1,0 +1,25 @@
+{
+    "name": "@vigihdev/assets-examples",
+    "version": "0.1.0-dev",
+    "description": "Super mini examples asset builder config (SASS + JS concat).",
+    "main": "index.js",
+    "type": "commonjs",
+    "private": true,
+    "author": "Vigihdev Developer",
+    "license": "MIT",
+    "keywords": [
+        "sass",
+        "mini",
+        "assets",
+        "builder"
+    ],
+    "scripts": {
+        "nodemon": "nodemon nodemon.js",
+        "grunt:test": "bash ./scripts/grunt.sh test",
+        "grunt:site": "bash ./scripts/grunt.sh site",
+        "grunt:assets": "bash ./scripts/grunt.sh assets",
+        "grunt:assets:sass": "bash ./scripts/grunt.sh assets:sass",
+        "grunt:assets:concat": "bash ./scripts/grunt.sh assets:concat",
+        "grunt:assets:watch": "bash ./scripts/grunt.sh assets:watch"
+    }
+}
